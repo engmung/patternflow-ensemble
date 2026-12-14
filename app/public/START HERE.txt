@@ -1,0 +1,218 @@
+PATTERNFLOW  /  ENSEMBLE
+Portable edition    •    December 2026
+
+PLAY ON A LAPTOP
+1. Extract Ensemble-Portable.zip. Keep the folder together. Open
+   Ensemble/Open Ensemble.html in desktop Chrome or Edge. Windows may hide
+   the .html extension. The four sets work offline without an account.
+2. On Home, click Christmas Eve or press 1. Demo and Local only are fine.
+   Leave Internal selected, lower the volume and press Play in the bottom bar.
+3. Drag K4 (Spark) up to add sleigh bells and light up the tree. Drag K2
+   (Bloom) up to open the branches into a spiral. Double-click to reset a
+   knob. Hold Shift while dragging for small changes.
+4. With playback running, press 2 for Saturn Eclipse or 3 for Neon Shift.
+   Press 0 to fade to the silent Origin pattern. Press X to stop.
+
+SHOW THE PICTURE ON A TV OR PROJECTOR
+Extend your desktop. In Perform, click Screen ↗ and allow the popup. If a
+menu opens, choose Open standalone window. Move the new window to the other
+display and press F there. F returns to windowed mode. Keep both windows open.
+The laptop plays the music. Choose its audio output before the show.
+
+These steps need no hardware. For the illustrated guide, open show-guide.html
+and choose English or 한국어. The optional Ensemble-Panel-Trio.zip contains
+patterns for a compatible panel's own Patterns page. It contains no firmware.
+
+The hosted edition is at https://engmung.github.io/patternflow-ensemble/
+Christmas Eve     https://engmung.github.io/patternflow-ensemble/#christmas
+Saturn Eclipse    https://engmung.github.io/patternflow-ensemble/#saturn
+Neon Shift        https://engmung.github.io/patternflow-ensemble/#neon
+Origin            https://engmung.github.io/patternflow-ensemble/#origin
+
+CONNECT A PHYSICAL PANEL
+First time? Build and pair the hub and panel using the hardware guide.
+https://github.com/engmung/patternflow-ensemble/blob/main/docs/hardware.md
+
+1. Power on a compatible panel paired with the Ensemble hub. Close other
+   consoles using the hub. Connect the hub by USB or use Panels → Wi-Fi.
+2. To start quietly, open Origin and keep Internal selected. Click Start
+   show to open the screen, start playback and connect the hub. If the set
+   is running, use Connect show. Allow the popup. If prompted, click
+   Choose USB hub and select Patternflow Ensemble.
+3. Turn a knob. Look for Panel #1 → Screen #2 in Perform. Numbers vary.
+   If Local only remains in the bottom bar, click it and choose the panel.
+   To troubleshoot a device or screen, see CONNECT A RIG below.
+
+Knob control works without installing patterns. For matching patterns on
+the physical panel and the PC, continue to PANEL SYNC.
+
+SWITCH SETS WITHOUT STOPPING
+Click a cover on Home or press its number. The same keys switch sets in
+Perform and the audience window with Internal or Visuals only.
+
+    1   Christmas Eve       2   Saturn Eclipse
+    3   Neon Shift          0   Origin  ·  silent
+
+Internal plays the score. Switching to Origin fades the music to silence.
+Switching back to a scored set brings its music in. To keep all four sets
+silent, choose Visuals only. If stopped, press Run visuals to start the
+clock for fades. Return to Internal to hear the current score.
+Live MIDI disables set switching. Control external sound in your DAW.
+
+Choose Fade before switching. The default is 2 bars of the current set.
+Choose 1 for a quick change or 4 for a longer overlap. The music keeps
+playing while the next set loads. Cancel or Esc works during loading.
+Queued means the next set is ready. The fade begins on a bar line.
+The audience window stays open, and all four controls work throughout.
+X stops both sets. If stopped, choosing a cover opens it without playing.
+
+Each set starts at its first scene and keeps its own tempo. Recall restores
+the opening knob positions. Panel sync handles pattern selection separately.
+
+PANEL SYNC  /  SWITCH THE LED PATTERNS TOO
+1. Connect USB or Wi-Fi in Panels. Demo uses simulated devices.
+   In Perform, open Panel sync. Pick a physical panel under Pattern targets
+   and click Read patterns. Reading or linking sends no pattern change.
+2. Check the four menu choices for that panel. Pattern numbers can differ
+   between panels. The app looks for these installed patterns.
+
+      1   NOEL SPIRE R    noel_portrait (right knobs)
+          NOEL SPIRE L    noel_flip (fallback for left knobs)
+      2   Saturn Eclipse  saturn_eclipse
+      3   Neon Shift      neon_shift
+      0   Origin          built into the panel
+
+   Pick any installed item or choose Keep pattern to skip that key.
+   Click Link panel. Use the panel selector to repeat for other targets.
+3. To include the PC, connect the audience screen to the hub and wait for
+   Online. See CONNECT A RIG below. Return to Panel sync. Under PC · Screen
+   click Link screen. Check the panel number shown there. The screen uses
+   the assignments of the lowest-numbered linked physical panel.
+4. Click Sync current to test the selected set. Sent means the command
+   went out. Confirmed means the target reported that pattern. If you see
+   Unconfirmed, check the panel and connection before trying again.
+5. Click Done. Choose a set in Perform. Linked panels switch halfway
+   through the fade, or as soon as the new set opens when stopped.
+   Press the current set's number again to resend its pattern.
+
+To drive the PC from the hub, keep Perform open with the dialog closed.
+Send a different pattern number to the linked screen. A unique match on
+its reference panel selects the matching PC set. The app ignores ambiguous
+assignments and does not relay that incoming cue to the other panels.
+When you step through several patterns quickly, the PC follows the last
+selection. A turn can replace a set before the fade starts. If the fade
+is already starting or in progress, Up next shows the last selection.
+The next switch runs after the current fade. Choose Fade → 1 bar for
+shorter transitions. Keep the hub's Pattern rule on Sync for direct control.
+
+MISSING A PATTERN?
+Choose Panel sync → Review 3 in Patterns to prepare the right-hand tree,
+Saturn and Neon file pairs. Origin requires no installation. Reviewing
+files clears the links and opens the install list without writing to a panel.
+
+CAUTION  Installing replaces existing custom modules on each selected panel.
+Check the targets and include every module you want to keep. Keep backup
+copies of the .pfm and .json pairs before you install. If the panel already
+has the patterns, skip installation and use Read patterns.
+
+Links and assignments last for this connection only. After a dropout,
+reconnect or pattern count change, read and link the affected panel again.
+Rescan also clears its link. Check the new list and click Link panel again.
+If the screen or its reference panel changes, link the screen again.
+Projects never store panel recall permission.
+
+ORIGIN  /  FOUR LIVE CONTROLS
+K1   hue      Choose the color.
+K2   speed    Change the motion speed. Turn fully down to freeze it.
+K3   mode     Choose one of five grid layouts.
+K4   freq     Change the spacing of the bands inside each tile.
+Origin has no audio clips. Run visuals lets you time the next transition.
+
+CHRISTMAS EVE  /  FOUR LIVE CONTROLS
+K1   Spin     Groove    Brushed rhythm to syncopated steps and pulsing keys.
+K2   Bloom    Room      Close piano to a long hall with harp reflections.
+K3   Palette  Keys      Soft felt piano to bright keys and reeds.
+K4   Spark    Bells     Distant chimes to sleigh bells and cascading replies.
+The bass stays centered. Use Recall in Perform to return to the opening mix.
+The names on the right of the four dials show the sound controls.
+
+SATURN ECLIPSE  /  FOUR LIVE CONTROLS
+K1   Tilt     Strings   Open the rings and bring the bowed strings forward.
+K2   Phase    Light     Widen the crescent and brighten the organ and piano.
+K3   Density  Pulse     Thicken the rings and build the cello and drum pulse.
+K4   Roll     Space     Turn the planet and bring in distant brass and echoes.
+Press Play and select Transit to sweep through the eclipse. Move a control
+to take over. Recall returns the four knobs to their saved starting positions.
+The matching panel files are in Create → Assets → Review Saturn in Patterns.
+
+NEON SHIFT  /  FOUR LIVE CONTROLS
+K1   Speed     Bass    Move from deep sub bass to syncopated octave jumps.
+K2   Spectrum  Tone    Brighten the synth chords and lead.
+K3   Traffic   Drums   Bring in breakbeats, hi-hats and percussion.
+K4   Boost     Lift    Build arpeggios, rhythmic echoes and rising synths.
+Select Express during playback for an eight-bar ride at 108 BPM. Move a
+knob to take over. Recall returns the four controls to their saved positions.
+Find the panel files in Create → Assets → Review Neon Shift in Patterns.
+
+SCENES AND REHEARSAL
+Click a scene during playback to cue it for the next bar. On a set with
+music, press V for Star Voyage, Transit or Express. Moving a knob takes
+over. T toggles Scene link, which recalls the knob positions for each scene.
+Soundcheck.html tests the project audio in memory with no speaker output.
+
+CONNECT A RIG
+Close any other serial console first. Choose Panels → USB, pick your existing
+Patternflow Ensemble hub and confirm that the connection badge says USB.
+Choose Wi-Fi instead if the hub is reachable on your network. Allow the local
+network permission when prompted. A browser may restrict hardware in local
+files. Use the hosted app for hardware access when necessary.
+
+Perform automatically listens to a single physical panel. With several,
+choose the input panel. A brief dropout shows Waiting and the same panel
+resumes on return. Your choice stays in this tab across project changes.
+Choose Local only to ignore hardware. Click Auto to restore automatic input.
+To send knob changes back, check Also send Perform changes to the selected
+panel and choose the numbered panel. This is separate from Panel sync.
+Return control turns off on reconnect or when opening a different project.
+When K4 selects panel patterns, the fourth software macro stays local.
+
+To bring the PC display online, click Connect screen #2 in the footer
+(the number may differ). You can also select the offline screen in Panels
+or Map and click Connect screen. For a new rig, choose Screen options and
+Add new screen to hub. Allow the popup. Wait for Screen #2 · Online and
+press F in the audience window. Keep the console and display windows open.
+To send set changes to that screen, use Panel sync → Link screen.
+
+Screen options lets you switch between Follow performance and direct screen
+knob control from the hub. A standalone window does not join the hub.
+Closing the window takes its saved slot offline after a few seconds.
+Reconnect that same slot on a different laptop to keep its position and links.
+
+Use Panels → Map for linking and arrangement. Choose a panel's Settings for
+sensitivity. Nodes → Hub graph edits physical routing. Connections controls
+this computer. MIDI monitor shows hub messages and can listen to a selected
+MIDI port. Stop Live separately when Live MIDI is the clock.
+
+The tree modules are in Create → Assets. Choose Review tree · Right for a
+64 × 128 panel with knobs on the right. Check the target and pattern list
+before sending. Do not replace a working rig for a rehearsal. Never install
+untrusted panel modules. Firmware and Wi-Fi details are not part of a project.
+
+SAVE AND SHARE
+Ctrl+S makes a local checkpoint. Ctrl+Shift+S exports a .pfensemble file.
+Use Share → Export after editing and keep the file on your backup drive.
+Open the file from Home on the next computer. Browser storage is local to
+this app location and profile. It does not follow you to the other computer.
+Capture setup explicitly includes device roles, positions and available scenes.
+Applying a layout needs your review. Device IDs and pairing stay local.
+
+CREATE
+Create → Sound edits loops, steps, levels and effects. Trimming or rate-matching
+sample loops changes pitch. Create → Visual edits and previews GLSL.
+In Create → Create with AI, describe the change and click Copy prompt.
+Paste the prompt into your AI tool. Bring the JSON response back to
+Ensemble and choose Validate & preview. Apply to project stops playback.
+Use authoring/example.json and authoring/ai.schema.json as starting points.
+
+Code MIT. Show content and documentation CC BY-SA 4.0, except as indicated
+in individual assets. Patternflow / engmung and Ensemble contributors.
