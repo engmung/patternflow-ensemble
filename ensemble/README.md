@@ -1,6 +1,8 @@
 # Ensemble devices
 
-Start with [one hub and one panel](../docs/hardware.md). Use the [browser app](https://engmung.github.io/patternflow-ensemble/) for music, live sets and the audience screen.
+One hub coordinates a group of panels over Wi-Fi. Each panel runs its own patterns. The hub handles knob changes, pattern selection, wires, saved scenes and USB MIDI. Use **Panels → Map** in the [browser app](https://engmung.github.io/patternflow-ensemble/) to set the rules and check which panels follow a turn.
+
+[Connect the hardware](../docs/hardware.md) · [Eight-panel festival setup](../examples/seoul-design-festival/) · [Try the virtual panels](../README.md#try-eight-panels-in-your-browser)
 
 | Directory | Purpose |
 | --- | --- |

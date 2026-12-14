@@ -1,14 +1,51 @@
 # Patternflow Ensemble
 
-**[Open Ensemble](https://engmung.github.io/patternflow-ensemble/)** · [한국어](README.ko.md) · [Show guide](https://engmung.github.io/patternflow-ensemble/show-guide.html#en) · [Hardware setup](docs/hardware.md) · [Offline ZIP](https://github.com/engmung/patternflow-ensemble/releases/latest/download/Ensemble-Portable.zip)
+[한국어](README.ko.md) · **[Open Ensemble](https://engmung.github.io/patternflow-ensemble/)** · [Connect your panels](docs/hardware.md) · [Download for offline use](https://github.com/engmung/patternflow-ensemble/releases/latest/download/Ensemble-Portable.zip)
 
-Ensemble connects [Patternflow](https://github.com/engmung/Patternflow) LED panels, routes MIDI and lets you play visuals and music together in a browser. Try the four sets below with just a laptop.
+**Patternflow Ensemble connects several [Patternflow](https://github.com/engmung/Patternflow) LED panels to one hub.** Turn a knob on one panel and decide which others follow. They can respond together, pass the change across the room in a wave, or stay independent. Save a combination of patterns and knob positions as a scene and bring it back with one button or a MIDI note.
 
-## Play your first set
+## Eight panels at Seoul Design Festival
 
-1. Open [Christmas Eve](https://engmung.github.io/patternflow-ensemble/#christmas) in desktop Chrome or Edge. Leave **Demo** and **Local only** selected.
-2. Turn the volume down and click **Play**. Drag **K4 · Spark** up. The lights on the tree sparkle and sleigh bells join the music. Double-click the knob to reset it.
-3. Press **2** to crossfade into Saturn Eclipse. Try the other number keys while the music plays. Press **X** to stop.
+[<img src="examples/seoul-design-festival/wall.jpg" width="52%" alt="Eight Patternflow panels showing different patterns in two rows of four at COEX">](https://patternflow.work/inside/seunghun-sdf-seoul) [<img src="examples/seoul-design-festival/controls.jpg" width="46%" alt="The operator’s view with the hub, Ensemble on a laptop, a MiniLab 3 and the panels on the wall">](examples/seoul-design-festival/)
+
+Ensemble started with this wall at COEX in November 2026. Visitors could walk up and turn the knobs on any panel. When it was time to show another group of patterns, a single press on a MiniLab 3 recalled a scene across all eight through Ableton Live. A fader brought up the brightness for photos and brought it back down to save battery power.
+
+[Watch the wall in action](https://www.instagram.com/p/DgTXBUSSGrv/) · [Festival photos](https://patternflow.work/inside/seunghun-sdf-seoul) · [Setup, Live set and pattern decks](examples/seoul-design-festival/)
+
+## Try eight panels in your browser
+
+No hardware or music software needed. The map shows each panel’s pattern number and four bars for its knobs. Watch the **top bar** for K1.
+
+1. [Open Ensemble](https://engmung.github.io/patternflow-ensemble/) in desktop Chrome or Edge. Choose **Panels → Map** and select **Demo**.
+2. In the **Demo** section, move **Panels** from 10 to **8**. Above the map, select **2D → Arrange … → Grid** for two rows of four.
+3. Under **When a knob turns**, choose **Ripple**. Leave **Only along wires** off.
+4. Click panel **1**. Under **Set from the console**, switch from **This panel** to **By the rules**, then drag **K1** all the way up. The nearest panels follow first. Select panel **8** and drag K1 back down to send the wave the other way.
+
+Try **Sync** to move all eight bars together, then **Solo** to change just the panel you touch. Under **Knob by knob · Speed · Glide**, you can give each knob and the pattern selector a different rule. On a narrow screen, expand the rules below the map.
+
+**Want two separate rows?** Turn on **Wire**, drag between neighbors along each row, then turn **Wire** off. Set **Only along wires → On** and try **Sync** again. Each row now responds on its own.
+
+## Build your own installation
+
+Each panel runs its own patterns and needs power. One **ESP32-S3-DevKitC-1** acts as the hub for the whole group. It talks to the panels over Wi-Fi and connects to the computer over USB. The hub runs the panel rules even when the browser is closed.
+
+| What you want to do | Where to start |
+| --- | --- |
+| Connect the first pair | [Install the hub and panel firmware](docs/hardware.md), then open **Panels → USB**. Pair each panel and match its position on the map to the room. |
+| Give every panel a different pattern | Select one panel at a time and use **This panel → Pattern**. Choose **Scenes → Edit → Save** in an empty slot. The hub keeps up to eight scenes. |
+| Change patterns together | Set the pattern rule to **Sync**. Panels follow slot numbers, so use the same deck in the same order if they should show the same artwork. |
+| Use a music controller | In **Nodes → Hub graph**, route MIDI to the panels. Use **MIDI monitor** to inspect messages. **Nodes → Connections** maps controls to a project playing on this computer. |
+
+The hub sends panel 1’s K1 on MIDI channel 1, CC 24. To set that knob from a DAW with **Nodes** off, send CC 20 on channel 1. With **Nodes** on, the hub follows your graph for incoming CC messages. Either way, Note On messages 36–43 on channel 16 recall scenes 1–8. See the [MIDI reference](ensemble/PROTOCOL.md#midi-the-hubs-usb-jack).
+
+## One panel, a big screen and music
+
+At the [Seoul Design Startup Center networking party](https://patternflow.work/inside/seunghun-sdsc-seoul), one panel controlled a large LED screen and a live score in the browser. You can try the same controls with a mouse.
+
+Open [Christmas Eve](https://engmung.github.io/patternflow-ensemble/#christmas), lower the volume and press **Play**. Raise **K4 · Spark** to light up the tree and bring in sleigh bells. Press **2** to crossfade into Saturn Eclipse or **X** to stop.
+
+<details>
+<summary>Explore all four sets, connect a second screen or make a remix</summary>
 
 | Preview | Key | Set | Try this |
 | --- | :---: | --- | --- |
@@ -17,30 +54,16 @@ Ensemble connects [Patternflow](https://github.com/engmung/Patternflow) LED pane
 | [<img src="app/public/art/neon.webp" width="152" alt="Neon city at night">](https://engmung.github.io/patternflow-ensemble/#neon) | **3** | [Neon Shift](https://engmung.github.io/patternflow-ensemble/#neon) | Raise **K3** to add traffic and layer in drums. |
 | [<img src="app/public/art/origin.webp" width="152" alt="Repeating grid pattern">](https://engmung.github.io/patternflow-ensemble/#origin) | **0** | [Origin](https://engmung.github.io/patternflow-ensemble/#origin) | Fade to silence. Turn **K2** all the way down to freeze the pattern. |
 
-## Put the visuals on a second screen
+Extend the desktop, click **Perform → Screen ↗**, move the new window to the audience display and press **F** there. To use a physical panel, select it in place of **Local only**. Set **K4 → Fourth knob** on the map to control Spark, or **Steps patterns** to cycle through patterns.
 
-Extend your desktop to a TV or projector. In **Perform**, click **Screen ↗** and allow the pop-up. Move the new window to the display and press **F** there. Keep the controls on the laptop.
+To switch the panel’s artwork with the music, use **Perform → Panel sync → Read patterns** and check the assignments before choosing **Link panel**. The optional [panel ZIP](https://engmung.github.io/patternflow-ensemble/Ensemble-Panel-Trio.zip) has three patterns for a 64 × 128 panel with knobs on the right. Origin is built in. **Installing replaces custom patterns on the selected panels. Back them up first.**
 
-[See how one panel controlled the big screen and music at the Seoul Design Startup Center networking party.](https://patternflow.work/inside/seunghun-sdsc-seoul)
+Choose **Remix** in Perform, edit in **Create**, then use **Share → Export .pfensemble**. Open the file on another computer with **Home → Open file**. **Save** keeps checkpoints in the current browser.
 
-**Offline** · Extract the entire [portable ZIP](https://github.com/engmung/patternflow-ensemble/releases/latest/download/Ensemble-Portable.zip) and open `Ensemble/Open Ensemble.html`. All four sets are included. Keep the folder together.
+</details>
 
-## Connect panels and MIDI
+[Show guide](https://engmung.github.io/patternflow-ensemble/show-guide.html#en) · [Device firmware and protocol](ensemble/) · [App development](app/README.md) · [License and credits](LICENSE.md)
 
-The [hardware guide](docs/hardware.md) walks you through installing Ensemble firmware on a Patternflow panel and a spare ESP32-S3-DevKitC-1 board. This board is the Ensemble hub. It connects to your computer over USB and to the panels over Wi-Fi.
+For offline use, extract the entire [portable ZIP](https://github.com/engmung/patternflow-ensemble/releases/latest/download/Ensemble-Portable.zip) and open `Ensemble/Open Ensemble.html`. Keep the folder together.
 
-- **Panels → USB** connects the hub. Turn a knob to check that Perform follows. If the bottom bar says **Local only**, click it and select your panel.
-- **Panels → Map** lets you arrange panels and link them. Set **K4 → Fourth knob** to control Spark from the panel, or **Steps patterns** to cycle through patterns instead.
-- **Nodes → Hub graph** routes MIDI between devices. **Nodes → Connections** maps knobs and MIDI to the current project.
-
-To switch patterns with the sets, open **Perform → Panel sync**, select a panel and choose **Read patterns**. Check the assignments, then click **Link panel**.
-
-The optional [panel ZIP](https://engmung.github.io/patternflow-ensemble/Ensemble-Panel-Trio.zip) contains three patterns for a 64 × 128 panel with knobs on the right. Origin is built in. **Back up your custom patterns before installing. Installation replaces them on the selected panels.**
-
-## Make a copy and share it
-
-Choose **Remix** in Perform and edit the visuals or music in **Create**. **Save** keeps a checkpoint in this browser. Use **Share → Export .pfensemble** to send your version to someone else. They can open it from **Home → Open file**.
-
-[Developer guide](app/README.md) · [License and credits](LICENSE.md)
-
-By [Seunghun Lee (@engmung)](https://github.com/engmung) and the Ensemble contributors. Code is MIT. Original media and documentation are CC BY-SA 4.0 unless otherwise noted. Keep the credits with your remix.
+By [Seunghun Lee (@engmung)](https://github.com/engmung) and the Ensemble contributors. Code is MIT. Documentation and original media, including the festival photos, are CC BY-SA 4.0 unless otherwise noted.

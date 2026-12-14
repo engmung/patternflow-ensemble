@@ -1,8 +1,8 @@
-# Connect one Patternflow panel
+# Connect Patternflow panels to one hub
 
-The panel talks to an ESP32-S3 hub over Wi-Fi. The hub connects to your computer by USB. [Ensemble](https://engmung.github.io/patternflow-ensemble/) runs the visuals and sound in desktop Chrome or Edge. You can leave the laptop on its usual Wi-Fi.
+Start with one panel, then add a second to check the link. Each needs power and Ensemble-compatible firmware. One ESP32-S3 hub serves the whole group. Connect the computer to the hub by USB and leave the computer on its usual Wi-Fi. The panels join the hub’s Wi-Fi.
 
-**Already paired?** Skip to [Test the controls](#test-the-controls). For laptop playback and projector setup, see the [show guide](https://engmung.github.io/patternflow-ensemble/show-guide.html#en).
+**Already paired?** [Test the controls](#test-the-controls) or [use one panel with a screen](#optional-screen-and-sound). You can practice with [eight virtual panels](../README.md#try-eight-panels-in-your-browser) before flashing a board.
 
 ## Prepare the hub
 
@@ -36,7 +36,7 @@ If the installer reports a version mismatch, stop and check the checkout. Use on
 
 ## Pair the panel
 
-Do this before the show. Pairing briefly interrupts the hub's Wi-Fi. Keep both devices powered during updates.
+Pair panels before opening the installation. Pairing briefly interrupts the hub's Wi-Fi. Keep the hub and panels powered during updates.
 
 1. Close other consoles or serial monitors using the hub. In [Ensemble](https://engmung.github.io/patternflow-ensemble/), choose **Panels → USB → Patternflow Ensemble**. **Demo** shows simulated devices.
 2. Open **Settings → Device setup**. Check **Firmware** before adding a panel. The browser can remember an image and send it automatically when versions differ. For a stock panel, select **Choose firmware.bin** and verify the panel build above.
@@ -52,6 +52,17 @@ Do this before the show. Pairing briefly interrupts the hub's Wi-Fi. Keep both d
 If the panel refuses an update, hold K2 on the panel to open **NETWORK**, turn K4 to **UPDATE**, then retry.
 
 ## Test the controls
+
+1. Turn a knob on the first panel. In **Panels → Map**, check that the corresponding bar moves on the correct tile. Repeat [pairing](#pair-the-panel) for each additional panel. Use **Identify** to match the tiles to the physical panels before arranging them.
+2. With two or more linked panels online, set **Only along wires → Off**. Under **When a knob turns**, choose **Solo**. Turn K1 on the first panel and check that only its top bar moves. Switch to **Sync** and turn again. All linked panels should follow. If you use the on-screen slider, select **By the rules** first.
+3. Choose **Ripple** and turn K1 at one end of the installation. Check that nearby tiles respond first. Move the tiles to change the delay or adjust **Speed** under **Knob by knob · Speed · Glide**. If K4 changes patterns and you want a fourth control instead, choose **K4 → Fourth knob**.
+4. Use **This panel** to set different patterns and knob values on each unit. Under **Scenes → Edit**, save to an empty row. Click **Done**, change a value and recall the scene. See the [festival example](../examples/seoul-design-festival/) for a second scene and MIDI control.
+
+**For eight panels**, keep the computer on USB and phones off the hub hotspot. Budget eight Wi-Fi clients on the hotspot, including any computers and phones. For larger groups, configure the hub and panels on the same dedicated 2.4 GHz router using the [router settings](../ensemble/hub/hub_secrets.example.h). Verify every unit on site.
+
+The hub remembers panel identities, positions, rules, wires and stored scenes. After a restart it reads live values from the panels. Recall your opening scene explicitly. Keep the hub powered when closing the console. A connected computer is needed for the browser’s sound and screen projects.
+
+## Optional screen and sound
 
 1. Open **Home → Origin** for a silent start. In **Perform**, select **Internal**, then **Start show** or **Connect show** if already playing. Allow the screen window.
 2. Look for **Panel #1 → Screen #2**. Numbers vary. If you see **Local only**, click it and choose your physical panel. Turn a knob to check that the picture responds.

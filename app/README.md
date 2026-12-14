@@ -1,12 +1,14 @@
 # Patternflow Ensemble
 
-[Repository](../README.md) · [First hub and panel](../docs/hardware.md) · [Device protocol](../ensemble/PROTOCOL.md)
+[Repository](../README.md) · [Connect panels](../docs/hardware.md) · [Device protocol](../ensemble/PROTOCOL.md)
 
-One set of four knobs controls the picture and the music. You can play on a laptop, put the picture on a second screen, or use a Patternflow panel as the controller.
+Use **Panels → Map** to arrange panels, set how knob changes travel between them and save scenes. **Nodes → Hub graph** routes MIDI to the devices. Start with the [eight-panel demo](../README.md#try-eight-panels-in-your-browser) or the [Seoul Design Festival setup](../examples/seoul-design-festival/).
+
+The browser can also run a visual and sound project. **Nodes → Connections** maps inputs to that project. The examples below cover this side of the app.
 
 [Open Ensemble](https://engmung.github.io/patternflow-ensemble/) · [Show setup](https://engmung.github.io/patternflow-ensemble/show-guide.html#en) · [한국어 공연 준비](https://engmung.github.io/patternflow-ensemble/show-guide.html#ko) · [Operator guide](public/START%20HERE.txt)
 
-## Try it on a laptop
+## Try a screen and sound project on a laptop
 
 1. Open [Christmas Eve](https://engmung.github.io/patternflow-ensemble/#christmas) in desktop Chrome or Edge. Leave **Demo** and **Local only** as they are. You can play without a panel or a music app.
 2. At low volume, press **Play** in the bottom bar. Drag **K4 · Spark** up to add sleigh bells and light up the tree. Drag **K2 · Bloom** to open the branches into a spiral. Double-click a knob to reset it.
