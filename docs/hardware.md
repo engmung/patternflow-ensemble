@@ -1,12 +1,14 @@
 # Connect Patternflow panels to one hub
 
+[한국어](hardware.ko.md) · [Back to Ensemble](../README.md) · [Seoul Design Festival setup](../examples/seoul-design-festival/)
+
 Start with one panel, then add a second to check the link. Each needs power and Ensemble-compatible firmware. One ESP32-S3 hub serves the whole group. Connect the computer to the hub by USB and leave the computer on its usual Wi-Fi. The panels join the hub’s Wi-Fi.
 
 **Already paired?** [Test the controls](#test-the-controls) or [use one panel with a screen](#optional-screen-and-sound). You can practice with [eight virtual panels](../README.md#try-eight-panels-in-your-browser) before flashing a board.
 
 ## Prepare the hub
 
-For a first build, use an ESP32-S3-DevKitC-1, a USB data cable, Python 3, [PlatformIO](https://platformio.org/) and Bash (Git Bash on Windows). Start each command block at the root of this repository.
+For a first build, use an ESP32-S3-DevKitC-1, a USB data cable, desktop Chrome or Edge, Git, Python 3, [PlatformIO](https://platformio.org/) and Bash (Git Bash on Windows). Start each command block at the root of this repository.
 
 1. Connect the hub's **COM** jack for the first flash. In [ensemble/hub](../ensemble/hub/), copy `hub_secrets.example.h` to `hub_secrets.h`. Set a private hotspot name and password in the copy. Keep it out of version control.
 2. Replace `COMx` with the board's serial port.

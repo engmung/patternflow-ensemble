@@ -29,6 +29,8 @@ A single cue can now change the whole wall while visitors keep individual contro
 
 For real hardware, copy one deck link into **Create → Patterns** and choose **Add**. Review the order and target panels. **Installing replaces the custom patterns on every selected panel. Back up the originals first.** Scenes refer to slot numbers. After changing a deck, check each scene before opening the installation.
 
+Some firmware builds have less space for large patterns than the festival build. If you see `Still not enough memory after a restart`, leave out the largest pattern and try again. See the [festival memory notes](https://github.com/engmung/patternflow-exhibition-2026/tree/main/ensemble#limits-and-known-problems).
+
 ## Recall scenes from Ableton Live
 
 The included [sdf.als](sdf.als) was saved in Live 12.4 Suite with the Core Library and Suite devices. Connect the hub’s **USB** port before opening the set. Check **MIDI To** on both tracks.

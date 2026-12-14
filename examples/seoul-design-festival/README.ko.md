@@ -12,7 +12,7 @@
 
 당시 쓴 [Live 세트](sdf.als)에는 장면을 부르는 MIDI 신호가 들어 있습니다. **실제 장면과 노드 설정은 당시 허브에 저장돼 있어 이 파일에 포함되지 않습니다.** 아래는 같은 방식으로 새 장면 두 개를 만드는 예입니다. 가상 패널로 연습할 때는 Live도 필요 없어요.
 
-1. [앙상블](https://engmung.github.io/patternflow-ensemble/)의 **Panels → Map**에서 **Demo**를 고르세요. **Panels**를 **8**로 맞추고 **Arrange … → Grid**를 누릅니다. [실물 패널](../../docs/hardware.md)을 쓴다면 **USB**로 연결하고, 패널마다 번호를 확인해 지도에서도 실제 위치에 맞춰 놓으세요.
+1. [앙상블](https://engmung.github.io/patternflow-ensemble/)의 **Panels → Map**에서 **Demo**를 고르세요. **Panels**를 **8**로 맞추고 **Arrange … → Grid**를 누릅니다. [실물 패널](../../docs/hardware.ko.md)을 쓴다면 **USB**로 연결하고, 패널마다 번호를 확인해 지도에서도 실제 위치에 맞춰 놓으세요.
 2. **When a knob turns**에서 **Solo**를 선택하세요. 패널을 한 대씩 클릭하고 **This panel**에서 각자 다른 패턴과 노브 값을 정하세요.
 3. **Scenes → Edit**에서 빈칸에 이름을 쓰고 그 줄의 **Save**를 누르세요. 여기서는 1번과 2번이 비어 있다고 가정합니다.
 4. 패널 하나를 고르고 **Set from the console → All at once**를 누르세요. **Pattern**을 바꾸면 여덟 대가 같은 번호의 패턴으로 넘어갑니다. 이 조합을 두 번째 장면으로 저장하세요. **Done**을 누르고 두 장면 버튼을 번갈아 눌러 보세요.
@@ -28,6 +28,8 @@
 | 11월 28일 | [sdf_1128](https://community.patternflow.work/community/d/a68d3039623949e4) | 20 |
 
 실물 패널에 쓰려면 덱 하나의 주소를 복사해 **Create → Patterns**에 붙여 넣고 **Add**를 누르세요. 패턴 순서와 설치 대상을 확인하세요. **설치하면 선택한 모든 패널에서 기존 사용자 패턴이 교체되므로 먼저 백업하세요.** 장면에는 패턴 번호가 저장됩니다. 덱을 바꾼 뒤에는 장면마다 의도한 패턴이 나오는지 확인하세요.
+
+전시 당시와 펌웨어 버전이 다르면 큰 패턴이 메모리에 들어가지 않을 수 있습니다. 설치 중에 `Still not enough memory after a restart`가 뜨면 가장 큰 패턴을 빼고 다시 시도하세요. [전시 당시와 이후 버전의 메모리 비교](https://github.com/engmung/patternflow-exhibition-2026/tree/main/ensemble#limits-and-known-problems)
 
 ## Ableton Live로 장면 불러오기
 

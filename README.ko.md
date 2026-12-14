@@ -1,6 +1,6 @@
 # Patternflow Ensemble
 
-[English](README.md) · **[앙상블 열기](https://engmung.github.io/patternflow-ensemble/)** · [패널 연결하기](docs/hardware.md) · [오프라인 ZIP](https://github.com/engmung/patternflow-ensemble/releases/latest/download/Ensemble-Portable.zip)
+[English](README.md) · **[앙상블 열기](https://engmung.github.io/patternflow-ensemble/)** · [패널 연결하기](docs/hardware.ko.md) · [오프라인 ZIP](https://github.com/engmung/patternflow-ensemble/releases/latest/download/Ensemble-Portable.zip)
 
 **패턴플로우 앙상블은 여러 대의 [패턴플로우](https://github.com/engmung/Patternflow)를 허브 하나에 연결해 함께 조작하는 도구입니다.** 한 대의 노브를 돌렸을 때 어느 패널이 어떻게 따라올지 정할 수 있어요. 모두 동시에 바뀌게 하거나, 가까운 패널부터 물결처럼 퍼지게 하거나, 각자 따로 움직이게 할 수 있습니다. 마음에 드는 패턴과 노브 조합은 장면으로 저장해 뒀다가 버튼 하나나 MIDI 신호로 다시 불러옵니다.
 
@@ -14,7 +14,7 @@
 
 ## 장비 없이 패널 8대 조작해 보기
 
-브라우저에서 가상 패널을 사진처럼 배치해 보세요. 지도에는 패널마다 패턴 번호와 노브 값 네 개가 표시됩니다. **맨 위 막대가 첫 번째 노브(K1)**입니다.
+브라우저에서 가상 패널을 사진처럼 배치해 보세요. 지도에는 패널마다 패턴 번호와 노브 값 네 개가 표시됩니다. **맨 위 막대**가 첫 번째 노브(K1)의 값입니다.
 
 1. PC용 Chrome이나 Edge에서 [앙상블](https://engmung.github.io/patternflow-ensemble/)을 열고 **Panels → Map**으로 이동한 뒤 **Demo**를 선택하세요.
 2. **Demo** 영역의 **Panels** 슬라이더를 10에서 **8**로 옮기세요. 지도 위에서 **2D → Arrange … → Grid**를 고르면 네 대씩 두 줄로 놓입니다.
@@ -31,7 +31,7 @@
 
 | 하고 싶은 일 | 설정 방법 |
 | --- | --- |
-| 패널 두 대부터 연결하기 | [허브와 패널에 펌웨어를 설치](docs/hardware.md)하고 **Panels → USB**에서 허브를 연결하세요. 패널을 한 대씩 추가하고 지도에서 실제 위치에 맞춰 놓으세요. |
+| 패널 두 대부터 연결하기 | [허브와 패널에 펌웨어를 설치](docs/hardware.ko.md)하고 **Panels → USB**에서 허브를 연결하세요. 패널을 한 대씩 추가하고 지도에서 실제 위치에 맞춰 놓으세요. |
 | 패널마다 다른 패턴 띄우기 | 한 대씩 선택해 **This panel**에서 **Pattern**을 바꾸세요. **Scenes → Edit**에서 빈칸의 **Save**를 누르면 이 조합을 저장할 수 있어요. 허브 한 대에 장면 여덟 개까지 저장됩니다. |
 | 같은 패턴으로 함께 넘기기 | 패턴 전환 규칙을 **Sync**로 설정하세요. 패턴 번호가 전달되므로 같은 그림을 띄우려면 각 패널의 패턴 순서도 같아야 합니다. |
 | MIDI 컨트롤러 연결하기 | **Nodes → Hub graph**에서 패널에 보낼 신호를 정하고 **MIDI monitor**에서 확인하세요. 컴퓨터에서 연 프로젝트에 노브나 MIDI를 연결할 때는 **Nodes → Connections**를 씁니다. |
